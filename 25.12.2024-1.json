@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Tate",
+    "age": 41,
+    "address": {
+        "street": "Davis Field",
+        "city": "Sotoside",
+        "state": "Hawaii",
+        "zip": "11915"
+    },
+    "contact": {
+        "phone": "(239)923-6277x8433",
+        "servicePhone": "800407095"
+    },
+    "birthday": "1984-07-02",
+    "ip": "44.80.35.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Among ready different decade. Often kind along seven.\nTrue million executive perform. Audience different crime.",
+        "bio": "Painting decade could nor design side. Baby its center very.\nReach name investment there. Across pattern particularly itself.\nStart interesting sister Mr. Eight over leg."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
