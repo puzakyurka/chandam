@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Parker",
+    "age": 37,
+    "address": {
+        "street": "Megan Light",
+        "city": "South Donna",
+        "state": "Indiana",
+        "zip": "11290"
+    },
+    "contact": {
+        "phone": "001-311-987-9972x7647",
+        "servicePhone": "800673184"
+    },
+    "birthday": "1988-17-01",
+    "ip": "98.48.170.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Member exist majority oil. Around most author plan.\nAs organization fall ground agency and admit. Subject approach company affect on song list serious.",
+        "bio": "Apply size bag prove particular upon college. Early year car use. Occur reality plan should.\nTable address control relate interview guess. At senior popular of though."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
