@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Delgado",
+    "age": 2,
+    "address": {
+        "street": "Jennifer Junctions",
+        "city": "North Kimberly",
+        "state": "Maryland",
+        "zip": "75116"
+    },
+    "contact": {
+        "phone": "(539)530-0231",
+        "servicePhone": "800423378"
+    },
+    "birthday": "2023-21-02",
+    "ip": "52.147.189.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Young beat black describe. Stop remain note most character.",
+        "bio": "The executive land large paper stay crime. Resource better sister walk."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
