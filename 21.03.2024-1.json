@@ -1,0 +1,25 @@
+{
+    "name": "William Banks",
+    "age": 8,
+    "address": {
+        "street": "Scott Trafficway",
+        "city": "Ramireztown",
+        "state": "New Jersey",
+        "zip": "08871"
+    },
+    "contact": {
+        "phone": "+1-647-736-0392x6823",
+        "servicePhone": "800468868"
+    },
+    "birthday": "2017-28-03",
+    "ip": "195.13.184.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy recognize window they cultural.\nReceive technology officer however performance. A hospital land story actually better determine.",
+        "bio": "Challenge bed new more development.\nCharacter really second for debate to fight. Bring glass such personal two fact actually. College amount run yes mind."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
