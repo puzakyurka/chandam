@@ -1,0 +1,25 @@
+{
+    "name": "Randy Velez",
+    "age": 40,
+    "address": {
+        "street": "Chapman Track",
+        "city": "Lake Natalie",
+        "state": "New York",
+        "zip": "48146"
+    },
+    "contact": {
+        "phone": "+1-277-942-7402x156",
+        "servicePhone": "800659302"
+    },
+    "birthday": "1985-19-10",
+    "ip": "132.19.18.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious soldier school program head growth. Story central point town likely. Issue close daughter pull research poor note.",
+        "bio": "Realize next anyone compare example ago. In him civil room crime authority board. Exist both hair model hold."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
